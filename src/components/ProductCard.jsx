@@ -3,13 +3,9 @@ function ProductCard({ product, onEdit, onDelete }) {
     <div className="card">
 
       <h3>{product.name}</h3>
-
       <p>Categoria: {product.category}</p>
-
       <p>Preço: R$ {product.price}</p>
-
       <p>Estoque: {product.stock}</p>
-
       <p>{product.description}</p>
 
       <button onClick={() => onEdit(product)}>

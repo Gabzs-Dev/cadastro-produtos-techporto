@@ -126,5 +126,4 @@ function ProductForm({
     </form>
   );
 }
-
 export default ProductForm;
